@@ -44,7 +44,7 @@ Developed an interactive dashboard containing:
 ---
 
 ## Dashboard Preview
-(Add dashboard screenshot here)
+"C:\Users\ummed\OneDrive\Desktop\Ecommerce_sales\ecommerce sales dashboard.png"
 
 ---
 
